@@ -212,12 +212,11 @@ Opens at http://localhost:3000
 
 ---
 
-## Team
+## Author
 
 | Name | Role |
 |------|------|
-| Ahmed Almuharaq | Lead Developer - Backend, AI Agents, Architecture |
-| Malick Diop | Frontend Developer - Dashboard, Map, UI/UX |
+| Ahmed Almuharaq | Developer - Backend, AI Agents, Frontend, Architecture |
 
 Supervisor: Prof. Christophe Guyeux
 Institution: Universite Marie et Louis Pasteur - Montbeliard
