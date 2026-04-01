@@ -38,11 +38,17 @@ The system integrates three LLMs (Claude, Gemini, Mistral) with real-time data f
 
 ## Architecture
 
-Frontend (React + Leaflet.js) -> FastAPI Backend -> LangGraph Orchestrator -> ChromaDB + Real APIs + Multi-LLM
+![System Architecture](pics/Gemini_Generated_Image_l8aekxl8aekxl8ae.png)
+
+*Full stack: React dashboard → FastAPI → LangGraph orchestrator → ChromaDB + SNCF/OSRM/OSM APIs + Claude/Gemini/Mistral*
 
 ---
 
 ## The 25 Agents
+
+![25-Agent Architecture in 4 Layers](pics/Gemini_Generated_Image_qqwv2jqqwv2jqqwv.png)
+
+![Agent Roles and Responsibilities](pics/Gemini_Generated_Image_zbtqq5zbtqq5zbtq.png)
 
 ### Layer 1 - Monitoring (7 agents)
 | Agent | Role | LLM |
@@ -89,6 +95,8 @@ Frontend (React + Leaflet.js) -> FastAPI Backend -> LangGraph Orchestrator -> Ch
 
 ## Data Sources
 
+![Data Sources and Information Flow](pics/Gemini_Generated_Image_l4m8cpl4m8cpl4m8.png)
+
 | Source | Data Type | Cost |
 |--------|-----------|------|
 | SNCF Open Data | TGV/TER/Intercites GTFS schedules | Free |
@@ -106,6 +114,8 @@ Frontend (React + Leaflet.js) -> FastAPI Backend -> LangGraph Orchestrator -> Ch
 ---
 
 ## Academic Foundation
+
+![Academic Foundation — cours_ia Curriculum](pics/Gemini_Generated_Image_eg6jcaeg6jcaeg6j.png)
 
 This project implements the full curriculum from Prof. Guyeux cours_ia (github.com/cguyeux/cours_ia):
 
@@ -186,6 +196,19 @@ Opens at http://localhost:3000
 
 ### Departure Times and Weather
 ![Departures](pics/screenshots/Screenshot%202026-04-01%20161038.png)
+
+### More Screenshots
+![Screenshot 7](pics/screenshots/Screenshot%202026-04-01%20161140.png)
+
+![Screenshot 8](pics/screenshots/Screenshot%202026-04-01%20161227.png)
+
+![Screenshot 9](pics/screenshots/Screenshot%202026-04-01%20161254.png)
+
+![Screenshot 10](pics/screenshots/Screenshot%202026-04-01%20161302.png)
+
+![Screenshot 11](pics/screenshots/Screenshot%202026-04-01%20161344.png)
+
+![Screenshot 12](pics/screenshots/Screenshot%202026-04-01%20161432.png)
 
 ---
 
